@@ -1,0 +1,49 @@
+# ========================
+# Backend
+# ========================
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/.env
+backend/.env.*
+
+# ========================
+# Frontend
+# ========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/out/
+frontend/.env
+frontend/.env.*
+
+# ========================
+# Keep env examples
+# ========================
+!backend/.env.example
+!frontend/.env.example
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+
+# ========================
+# OS / Editor
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ========================
+# Test coverage
+# ========================
+coverage/
+
+# ========================
+# Misc
+# ========================
+*.tmp
+*.swp
